@@ -1,0 +1,41 @@
+Target,Horizon,Model,MAE,RMSE,MAPE (%),Accuracy (%),90% Band Width
+Sales,15m,Naive,15.84,73.26,65.23,34.77,
+Sales,15m,Moving Avg,14.39,59.16,56.68,43.32,
+Sales,15m,Seasonal Statistical,14.0,56.3,48.59,51.41,
+Sales,15m,Linear Regression,13.8,53.95,45.94,54.06,
+Sales,15m,Non-Linear ML Regressor,13.32,53.61,48.12,51.88,61.71
+Sales,30m,Naive,16.64,74.1,69.41,30.59,
+Sales,30m,Moving Avg,15.61,60.41,61.03,38.97,
+Sales,30m,Seasonal Statistical,14.35,56.77,49.83,50.17,
+Sales,30m,Linear Regression,14.78,54.81,48.23,51.77,
+Sales,30m,Non-Linear ML Regressor,14.15,54.38,50.7,49.3,65.61
+Sales,1h,Naive,18.4,75.55,72.03,27.97,
+Sales,1h,Moving Avg,18.52,63.34,69.51,30.49,
+Sales,1h,Seasonal Statistical,15.13,57.65,51.92,48.08,
+Sales,1h,Linear Regression,16.8,56.73,52.66,47.34,
+Sales,1h,Non-Linear ML Regressor,15.81,55.94,56.6,43.4,74.47
+Sales,2h,Naive,24.15,81.71,90.58,9.42,
+Sales,2h,Moving Avg,25.19,71.4,91.54,8.46,
+Sales,2h,Seasonal Statistical,17.59,60.36,59.75,40.25,
+Sales,2h,Linear Regression,21.8,61.93,64.02,35.98,
+Sales,2h,Non-Linear ML Regressor,20.3,60.49,72.84,27.16,97.25
+Redemptions,15m,Naive,16.61,74.07,68.22,31.78,
+Redemptions,15m,Moving Avg,14.75,60.25,56.99,43.01,
+Redemptions,15m,Seasonal Statistical,14.57,57.8,49.79,50.21,
+Redemptions,15m,Linear Regression,14.22,55.02,48.92,51.08,
+Redemptions,15m,Non-Linear ML Regressor,13.75,54.62,51.37,48.63,63.19
+Redemptions,30m,Naive,17.29,74.86,71.43,28.57,
+Redemptions,30m,Moving Avg,16.19,62.05,61.68,38.32,
+Redemptions,30m,Seasonal Statistical,15.04,58.51,51.55,48.45,
+Redemptions,30m,Linear Regression,15.22,56.14,51.59,48.41,
+Redemptions,30m,Non-Linear ML Regressor,14.62,55.62,54.78,45.22,68.32
+Redemptions,1h,Naive,18.81,77.44,73.55,26.45,
+Redemptions,1h,Moving Avg,19.44,66.29,72.66,27.34,
+Redemptions,1h,Seasonal Statistical,15.95,59.88,54.43,45.57,
+Redemptions,1h,Linear Regression,17.15,58.6,55.57,44.43,
+Redemptions,1h,Non-Linear ML Regressor,16.14,57.64,59.05,40.95,75.89
+Redemptions,2h,Naive,25.4,85.86,94.67,5.33,
+Redemptions,2h,Moving Avg,27.06,77.32,99.24,0.76,
+Redemptions,2h,Seasonal Statistical,18.87,63.82,64.3,35.7,
+Redemptions,2h,Linear Regression,22.28,65.08,66.03,33.97,
+Redemptions,2h,Non-Linear ML Regressor,20.66,63.37,74.62,25.38,99.07
